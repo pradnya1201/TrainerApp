@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Trainer List</title>
+  <link rel="stylesheet" href="view-trainer.css">
+  <!-- Font Awesome for Search Icon -->
+   
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Exit button (top-right) -->
+  <a href="index.html" class="exit-btn">Exit</a>
+
+  <!-- Heading -->
+  <h1 class="main-heading" style="color: rgb(160, 113, 113);">Trainer List</h1>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button class="btn view-btn">Reset</button>
+
+    <!-- Search input + button -->
+    <div class="search-box">
+      <input type="text" id="trainerIdInput" placeholder="Enter Trainer ID" class="search-input">
+      <button class="btn search-btn">
+        <i class="fa fa-search"></i> 
+      </button>
+    </div>
+  </div>
+
+  <!-- Table -->
+  <table class="trainer-table">
+    <thead>
+      <tr>
+        <th class="table-head">TID</th>
+        <th class="table-head">Name</th>
+        <th class="table-head">Email</th>
+        <th class="table-head">Phone</th>
+        <th class="table-head">Subject</th>
+        <th class="table-head">Address</th>
+        <th class="table-head">Delete</th>
+      </tr>
+    </thead>
+     <tbody id="trainerTableBody"></tbody>
+  </table>
+    
+  <script src="view-trainer.js"></script>
+
+</body>
+</html>

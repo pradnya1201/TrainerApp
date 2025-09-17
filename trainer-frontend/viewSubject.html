@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Subject List</title>
+  <link rel="stylesheet" href="viewSubject.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Exit button -->
+  <a href="index.html" class="exit-btn">Exit</a>
+
+  <!-- Heading -->
+  <h1 class="main-heading">Subject List</h1>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button class="btn view-btn">View Subjects</button>
+
+    <!-- Search by Subject ID (API 8) -->
+    <div class="search-box">
+      <input type="text" id="searchSubject" placeholder="Enter Subject ID">
+      <button class="search-btn"><i class="fa fa-search"></i></button>
+    </div>
+
+    <!-- Get Trainers by Subject (API 5) -->
+    <div class="search-box">
+      <input type="text" id="trainerSubject" placeholder="Enter Subject Name">
+      <button class="trainer-subject-btn">Get Trainers</button>
+    </div>
+  </div>
+
+  <!-- Subject Table -->
+  <table class="custom-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Trainers</th>
+      </tr>
+    </thead>
+    <tbody id="subjectListBody">
+      <!-- Data will be loaded here -->
+    </tbody>
+  </table>
+
+  <!-- JS -->
+  <script src="viewSubject.js"></script>
+</body>
+</html>
