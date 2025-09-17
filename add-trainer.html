@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Trainer</title>
+    <link rel="stylesheet" href="add-trainer.css">
+</head>
+<body>
+    <h1 class="main-heading" 
+    style="text-align: center; 
+           font-family: Arial, Helvetica, sans-serif; 
+           font-size: 32px; 
+           color: black; 
+           padding: 15px 25px; 
+           border-radius: 12px;  
+           letter-spacing: 1px;">
+  Add Trainer
+</h1>
+
+
+    <div id="trainerForm">
+        <form id="trainerFormElement">
+
+            <label for="name">Trainer Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter trainer name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter email" required>
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" placeholder="Enter address" required>
+
+            <div style="text-align: center; margin-top: 20px;">
+  <button type="submit" style="background-color: #4CAF50; color: white; 
+                                padding: 10px 20px; border: none; 
+                                border-radius: 8px; cursor: pointer; 
+                                font-size: 16px;">
+    Add Trainer
+  </button>
+</div>
+
+          <a href="index.html" style="display: block; text-align: right;">
+  <button type="button" class="back-btn" 
+          style="padding: 4px 10px; font-size: 12px; border-radius: 5px;">
+    Back
+  </button>
+</a>
+
+        </form>
+    </div>
+
+    <script src="add-trainer.js"></script>
+</body>
+</html>

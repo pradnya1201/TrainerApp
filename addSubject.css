@@ -1,0 +1,92 @@
+/* General Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f3ff;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Exit Button */
+.exit-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #e67e22;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+.exit-btn:hover {
+  background: #d35400;
+}
+
+/* Heading */
+.main-heading {
+  text-align: center;
+  font-size: 32px;
+  color: #5e2ca5;
+  margin-bottom: 25px;
+}
+
+/* Form Styling */
+.subject-form {
+  width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #5e2ca5;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #5e2ca5;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  resize: vertical; /* Allow resizing only vertically */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #9b59b6;
+  box-shadow: 0 0 4px rgba(155, 89, 182, 0.5);
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #9b59b6;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #8e44ad;
+}

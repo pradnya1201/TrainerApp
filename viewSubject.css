@@ -1,0 +1,112 @@
+/* General Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f6f0fa;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Exit Button */
+.exit-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: #e67e22;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+.exit-btn:hover {
+  background: #d35400;
+}
+
+/* Heading */
+.main-heading {
+  text-align: center;
+  font-size: 32px;
+  color: #8e44ad;
+  margin-bottom: 20px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+/* View Subjects Button */
+.view-btn {
+  background-color: #8e44ad;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+.view-btn:hover {
+  background-color: #732d91;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  background: white;
+}
+
+.search-box input {
+  border: none;
+  padding: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box .search-btn {
+  background: #f3f3f3;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.search-box .search-btn:hover {
+  background: #ddd;
+}
+
+/* Table */
+.custom-table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.custom-table th,
+.custom-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.custom-table th {
+  background-color: #6c2eb9;
+  color: white;
+  font-weight: bold;
+}
+
+.custom-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.custom-table tr:hover {
+  background-color: #f1e6ff;
+}
